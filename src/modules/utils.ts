@@ -1,5 +1,5 @@
-import { addHours, format, formatDuration, intervalToDuration } from "date-fns";
-import { APIEmbed, APIEmbedField, EmbedBuilder } from "discord.js";
+import { format, formatDuration, intervalToDuration } from "date-fns";
+import { EmbedBuilder } from "discord.js";
 
 const DEFAULT_COLOR = 0x033280;
 

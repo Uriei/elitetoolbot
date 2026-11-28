@@ -1,6 +1,5 @@
-import { first as _first, upperCase as _upperCase } from "lodash";
+import { first as _first } from "lodash";
 import { IEdsmSystemData, ISystemData } from "../modules/models/system-data.model";
-import { differenceInMonths } from "date-fns";
 import { Log } from "../modules/logging";
 
 const EDSM_API_SYSTEMS = "https://www.edsm.net/api-v1/systems";

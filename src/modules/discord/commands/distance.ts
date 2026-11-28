@@ -5,7 +5,6 @@ import {
   MessageFlags,
   SlashCommandBuilder,
 } from "discord.js";
-import { upperCase as _upperCase } from "lodash";
 import { calculateDistance, getFormattedSystemName } from "../../../helpers/ed-distance-calc.helper";
 import { Log } from "../../logging";
 
